@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Brenda 👋 
 
-<!--
-**RisingJadeOK/RisingJadeOK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computational Linguist | GenAI Project Manager
 
-Here are some ideas to get you started:
+I bridge the gap between **Linguistic Theory** and **AI Safety Operations**. With 5 years of experience managing complex data solutions, I focus on how Agentic AI behaves in high-stakes domains like Banking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔍 What I’m Working On
+- **AI Safety Evaluation:** Building frameworks to catch where LLMs "know" the rules but fail to "follow" them.
+- **Pragmatic Red-Teaming:** Investigating how Korean honorifics and indirect speech acts bypass English-centric safety filters.
+- **Data Governance:** Standardizing the lifecycle of "Gold Standard" datasets for LLM alignment.
+
+## 🛠 Tech & Skills
+- **Linguistics:** Pragmatics, Semantics, Bilingual (KR/EN) Evaluation.
+- **AI/ML:** LLM Evaluation (HealthBench style), Agentic Workflow Safety, Red-Teaming.
+- **Management:** Data Life-cycle PM, SME Annotation Pipelines, Compliance Governance.
+
+## 📈 Recent Research Projects
+1. [Agentic-Compliance-Eval] - Financial agent safety framework.
+2. [Bilingual-Pragmatic-Safety] - Cross-lingual vulnerability research.
+3. [PM-Driven-Safety-Data] - High-fidelity data governance.
+
+---
+📫 **Let's connect!** *Specializing in the intersection of Human Language and Machine Alignment.*
