@@ -2,7 +2,7 @@
 
 ### Computational Linguist | GenAI Project Manager
 
-I bridge the gap between **Linguistic Theory** and **AI Safety Operations**. With 5 years of experience managing complex data solutions, I focus on how Agentic AI behaves in high-stakes domains like Banking.
+I bridge the gap between **Linguistic Theory** and **AI Safety Operations**. With 5 years of experience managing complex data solutions, I focus on how Agentic AI behaves in high-stakes domains like Banking, Healthcare, Insurance, EHS, etc.
 
 ---
 
