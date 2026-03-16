@@ -1,4 +1,4 @@
-# Hi, I'm Brenda 👋 
+# Hi there. 👋 
 
 ### Computational Linguist | GenAI Project Manager
 
@@ -8,12 +8,13 @@ I bridge the gap between **Linguistic Theory** and **AI Safety Operations** in t
 
 ## 🔍 What I’m Working On
 - **AI Safety Evaluation:** Building frameworks to catch where LLMs "know" the rules but fail to "follow" them.
+tackling the "Last-Mile problem".
 - **Pragmatic Red-Teaming:** Investigating how Korean honorifics and indirect speech acts bypass English-centric safety filters.
 - **Data Governance:** Standardizing the lifecycle of "Gold Standard" datasets for LLM alignment.
 
 ## 🛠 Tech & Skills
 - **Linguistics:** Pragmatics, Semantics, Bilingual (KR/EN) Evaluation.
-- **AI/ML:** LLM Evaluation (HealthBench style), Agentic Workflow Safety, Red-Teaming.
+- **AI/ML:** high stake domain specific LLM Custom evaluations, Agentic Workflow Safety, Red-Teaming.
 - **Management:** Data Life-cycle PM, SME Annotation Pipelines, Compliance Governance.
 
 ## 📈 Recent Research Projects
